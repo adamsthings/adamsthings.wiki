@@ -1,0 +1,3 @@
+# Ha bánatanak...
+`ne mondj vissza semmit csak hallgasd őket. Egyszer úgy is abbahagyják.`
+   - Egy bölcs mester.
